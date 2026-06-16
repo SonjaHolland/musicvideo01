@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Luxury TV Screen</title>
+
+<style>
+
+html, body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #050505;
+}
+
+/* TV Frame */
+
+#tv {
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 98vw;
+    height: 98vh;
+
+    padding: 10px;
+
+    box-sizing: border-box;
+
+    border-radius: 18px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #111 0%,
+        #666 10%,
+        #bbb 20%,
+        #444 35%,
+        #222 50%,
+        #777 70%,
+        #111 100%
+    );
+
+    box-shadow:
+        0 0 30px rgba(0,0,0,.9),
+        0 0 80px rgba(0,0,0,.6),
+        inset 0 0 10px rgba(255,255,255,.25);
+}
+
+/* Scherm */
+
+#screen {
+
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    background: black;
+}
+
+/* Glasreflectie */
+
+#screen:before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -40%;
+
+    width: 60%;
+    height: 100%;
+
+    background: linear-gradient(
+        110deg,
+        rgba(255,255,255,.00),
+        rgba(255,255,255,.10),
+        rgba(255,255,255,.00)
+    );
+
+    z-index: 2;
+
+    pointer-events: none;
+}
+
+/* LED onderaan */
+
+#screen:after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 6px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 120px;
+    height: 4px;
+
+    border-radius: 4px;
+
+    background: #00c8ff;
+
+    box-shadow:
+        0 0 10px #00c8ff,
+        0 0 20px #00c8ff,
+        0 0 30px #00c8ff;
+
+    z-index: 3;
+}
+
+iframe {
+
+    width: 100%;
+    height: 100%;
+
+    border: none;
+
+    position: relative;
+    z-index: 1;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="tv">
+
+    <div id="screen">
+
+        <iframe
+            src="https://www.youtube.com/embed/tubrPuAJeFo?autoplay=1&controls=0&loop=1&playlist=tubrPuAJeFo,YBUqDr14DEw,3V726_HShyY,450Unsb5BCw,w46bWxS9IjY,i6iBAuwBODA&rel=0&modestbranding=1&fs=1"
+            allow="autoplay; fullscreen"
+            allowfullscreen>
+        </iframe>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+
